@@ -278,10 +278,15 @@ using LocationMap = std::unordered_map<Location, std::vector<Location>, Location
 
 LocationMap locationMap = {
     {{Territory::Paris, Coast::None, false}, {}},
-    {{Territory::Brest, Coast::None, true}, {}},
+    {{Territory::Brest, Coast::None, false}, {}},
     {{Territory::Brest, Coast::North, true}, {}},
     {{Territory::Brest, Coast::West, true}, {}},
-    {{Territory::Picardy, Coast::None, true}, {}},
+    {{Territory::Picardy, Coast::None, false}, {}},
     {{Territory::Picardy, Coast::North, true}, {}},
-    {{Territory::Burgundy, Coast::None, true}, {}}
+    {{Territory::Burgundy, Coast::None, false}, {}},
+    {{Territory::Gascony, Coast::None, false}, {}},
+    {{Territory::Gascony, Coast::West, true}, {}},
+    {{Territory::Gascony, Coast::South, true}, {}},
+    {{Territory::Marseilles, Coast::None, false}, {}},
+    {{Territory::Marseilles, Coast::South, true}, {}}
 };
